@@ -9,73 +9,21 @@
 @site MetArt
 @type Gallery
 
-Private Exhibition - Gloria Sol
-Private Exhibition
-Released: Nov 28, 2026
-Featuring: Gloria Sol
-Director: Mario C. Valenti
-Rating: 9.6
-Presenting Tamila Qvist - Tamila Qvist
-Presenting Tamila Qvist
-Released: Nov 28, 2026
-Featuring: Tamila Qvist
-Director: Leonardo
-Rating: 9.4
-Leisure Mode - Jesie Rose
-Leisure Mode
-Released: Nov 28, 2026
-Featuring: Jesie Rose
-Director: Erro
-Rating: 9.2
-Delicate Delight - Dana Red
-Delicate Delight
-Released: Nov 28, 2026
-Featuring: Dana Red
-Director: Julia Kalias
-Rating: 9.3
-Soft Blue - Dakota Doll
-Soft Blue
-Released: Nov 27, 2026
-Featuring: Dakota Doll
-Director: David Ekmekci
-Rating: 9.5
-Dressed to Dazzle - Stefania James
-Dressed to Dazzle
-Released: Nov 27, 2026
-Featuring: Stefania James
-Director: Matiss
-Rating: 9.5
-Cruising Cutie - Anastasis Bar
-Cruising Cutie
-Released: Nov 27, 2026
-Featuring: Anastasis Bar
-Director: Koenart
-Rating: 9.3
-Sweetly Suggestive - Po
-Sweetly Suggestive
-Released: Nov 27, 2026
-Featuring: Po
-Director: Robert Graham
-Rating: 9.2
+Secret Garden - Toree
 
 #--------------------------------------------------------------------------------------------------#
 
 @site SexArt
 @type Gallery
 
-Delicate Mischief - Bonney Curly
-Delicate Mischief
-Released: Nov 28, 2026
-Featuring: Bonney Curly
-Director: David Menich
-Rating: 8.9
+Still Deciding - Viksi
 
 #--------------------------------------------------------------------------------------------------#
 
 @site VivThomas
 @type Gallery
 
-Perfect Pair - Luna Bunny - Mia De Vil
+Look Of Temptation - Matty Mila Perez - Nikoleta
 
 #--------------------------------------------------------------------------------------------------#
 #-- Movie -----------------------------------------------------------------------------------------#
@@ -84,7 +32,7 @@ Perfect Pair - Luna Bunny - Mia De Vil
 @site MetArt
 @type Movie
 
-Softly Wicked 2 - Betty Lang
+On The Edge 2 - Avery
 
 #--------------------------------------------------------------------------------------------------#
 #-- SexArt / Movie --------------------------------------------------------------------------------#
@@ -93,12 +41,7 @@ Softly Wicked 2 - Betty Lang
 @site SexArt
 @type Movie
 
-Shared Care - Layla Scarlett - Lula Stocch
-Shared Care
-Released: Nov 27, 2026
-Featuring: Layla Scarlett, Lula Stocch
-Director: Andrej Lupin
-Rating: 9.4
+Silent Intention - Sooky Sin - Adam Costa
 
 #--------------------------------------------------------------------------------------------------#
 #-- VivThomas / Movie -----------------------------------------------------------------------------#
@@ -107,12 +50,7 @@ Rating: 9.4
 @site VivThomas
 @type Movie
 
-On Location: Lee Anne And Angelika Grays
-On Location: Lee Anne And Angelika Grays
-Released: Nov 28, 2026
-Featuring: Lee Anne, Angelika Grays
-Director: Sandra Shine
-Rating: 9.5
+Cooling Touch - Clemence Audiard - Bonney Curly
 
 #--------------------------------------------------------------------------------------------------#
 #--------------------------------------------------------------------------------------------------#
