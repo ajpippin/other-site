@@ -9,30 +9,24 @@
 @site MetArt
 @type Gallery
 
-Curves and Curls - Anna Vega
-Curves and Curls
-Released: Dec 05, 2026
-Featuring: Anna Vega
-Director: Nudero
+Mosaic - Teddy Cute
+Mosaic
+Released: Dec 06, 2026
+Featuring: Teddy Cute
+Director: Robert Graham
+Rating: 8.8
+Blonde Persuasion - Ivi Rein
+Blonde Persuasion
+Released: Dec 06, 2026
+Featuring: Ivi Rein
+Director: Erro
+Rating: 9.5
+Toned Temptress - Irene Rouse
+Toned Temptress
+Released: Dec 06, 2026
+Featuring: Irene Rouse
+Director: James Allen
 Rating: 9.4
-Going Up - Polly White
-Going Up
-Released: Dec 05, 2026
-Featuring: Polly White
-Director: Matiss
-Rating: 9.5
-Sweet Sips - Veronika
-Sweet Sips
-Released: Dec 05, 2026
-Featuring: Veronika
-Director: Koenart
-Rating: 9.3
-Irresistible Company - Nikoleta
-Irresistible Company
-Released: Dec 05, 2026
-Featuring: Nikoleta
-Director: Tora Ness
-Rating: 9.5
 
 #--------------------------------------------------------------------------------------------------#
 
@@ -40,18 +34,18 @@ Rating: 9.5
 @type Gallery
 
 Quiet Moments - Aimee Rox
-Quiet Moments
-Released: Dec 05, 2026
-Featuring: Aimee Rox
-Director: David Menich
-Rating: 9.6
 
 #--------------------------------------------------------------------------------------------------#
 
 @site VivThomas
 @type Gallery
 
-Desire Takes Over - Shelena - Vicky Love
+A Little Detour - Lilly Mays - Mirka
+A Little Detour
+Released: Dec 06, 2026
+Featuring: Lilly Mays, Mirka
+Director: Tora Ness
+Rating: 9.3
 
 #--------------------------------------------------------------------------------------------------#
 #-- Movie -----------------------------------------------------------------------------------------#
@@ -60,7 +54,12 @@ Desire Takes Over - Shelena - Vicky Love
 @site MetArt
 @type Movie
 
-On The Edge 2 - Avery
+We Had a Moment 2 - Cherry Blossom
+We Had a Moment 2
+Released: Dec 06, 2026
+Featuring: Cherry Blossom
+Director: David Ekmekci
+Rating: 9.6
 
 #--------------------------------------------------------------------------------------------------#
 #-- SexArt / Movie --------------------------------------------------------------------------------#
@@ -69,7 +68,12 @@ On The Edge 2 - Avery
 @site SexArt
 @type Movie
 
-Cool Down - Lily Blossom - Mia De Vil
+Morning Whim - AliceXO - Yeri Blue
+Morning Whim
+Released: Dec 06, 2026
+Featuring: AliceXO, Yeri Blue
+Director: Andrej Lupin
+Rating: 8.9
 
 #--------------------------------------------------------------------------------------------------#
 #-- VivThomas / Movie -----------------------------------------------------------------------------#
