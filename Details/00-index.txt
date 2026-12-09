@@ -9,24 +9,7 @@
 @site MetArt
 @type Gallery
 
-Red Garter - Mila Azul
-Red Garter
-Released: Dec 08, 2026
-Featuring: Mila Azul
-Director: James Allen
-Rating: 9.5
-Presenting Liv Lauren - Liv Lauren
-Presenting Liv Lauren
-Released: Dec 08, 2026
-Featuring: Liv Lauren
-Director: James Allen
-Rating: 9.5
-Vanity Affair - Romy Marceau
-Vanity Affair
-Released: Dec 08, 2026
-Featuring: Romy Marceau
-Director: Tony G
-Rating: 9.0
+Green Bikini - Georgia
 
 #--------------------------------------------------------------------------------------------------#
 
@@ -34,11 +17,6 @@ Rating: 9.0
 @type Gallery
 
 For You - Betzz
-For You
-Released: Dec 08, 2026
-Featuring: Betzz
-Director: Erro
-Rating: 9.6
 
 #--------------------------------------------------------------------------------------------------#
 
@@ -46,11 +24,6 @@ Rating: 9.6
 @type Gallery
 
 Temptation Above - Blu Chanelle - Caramella Del X
-Temptation Above
-Released: Dec 08, 2026
-Featuring: Blu Chanelle, Caramella Del X
-Director: Sandra Shine
-Rating: 8.8
 
 #--------------------------------------------------------------------------------------------------#
 #-- Movie -----------------------------------------------------------------------------------------#
@@ -60,11 +33,6 @@ Rating: 8.8
 @type Movie
 
 Thai Swan 2 - Naksu
-Thai Swan 2
-Released: Dec 08, 2026
-Featuring: Naksu
-Director: Robert Graham
-Rating: 9.4
 
 #--------------------------------------------------------------------------------------------------#
 #-- SexArt / Movie --------------------------------------------------------------------------------#
@@ -73,7 +41,7 @@ Rating: 9.4
 @site SexArt
 @type Movie
 
-Morning Whim - AliceXO - Yeri Blue
+Anywhere You Are - Brady Bud - Lula Stocch
 
 #--------------------------------------------------------------------------------------------------#
 #-- VivThomas / Movie -----------------------------------------------------------------------------#
